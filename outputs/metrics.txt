@@ -1,0 +1,6 @@
+LSTM Model Evaluation
+========================
+
+RMSE : 4.9680
+MAE  : 2.8433
+MAPE : 3.54%
